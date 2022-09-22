@@ -6,3 +6,5 @@ Maandag avond was ik meteen heel fanatiek bezig om uit te zoeken hoe je het best
 
 Doormiddel van `scroll-snap-type: mandatory;` is de transmissie tussen de kaartjes nog fijner omdat je automatisch naar het volgende kaartje scrolt.
 
+Onder het kopje [slider](https://github.com/ThomasScheepers/ROCKET-PAGE/wiki/Bouwen#bouwen) op de wiki pagina bouwen staat meer informatie over wat ik precies gedaan heb met de horizontale scroll functie.
+
