@@ -6,4 +6,6 @@
 
 * :interrobang: [Testen](https://github.com/Tolga1999/ROCKET-PAGE/wiki/Testen)
 
+* :briefcase: [Persoonlijke Wiki](https://github.com/ThomasScheepers/ROCKET-PAGE/wiki/Persoonlijke-Wiki)
+
 * :gem: [Integreren](https://github.com/Tolga1999/ROCKET-PAGE/wiki/integreren)
