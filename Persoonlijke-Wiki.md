@@ -14,6 +14,17 @@ Ik heb geleerd dat samen werken soms moeilijk is en dat merge conflicten vervele
 
 Ik heb zelf heel veel van CSS en HTML geleerd waar ik in de eerste instantie niet van uit ging. Ik heb al best veel ervaring maar dingen zoals semantische elementen, `section:nth-child()` in CSS, structuur van je documenten en het valideren daarvan zijn allemaal nieuw voor mij.
 
+## Leertaken
+
+Breakdown schets responsive design
+<img alt="Oorspronkelijke schets" src="https://user-images.githubusercontent.com/62908209/190371598-e32df403-dd45-497c-b86b-8d1d8bc5f943.JPG" >
+
+
+Team canvas
+<img width="50%" src="https://user-images.githubusercontent.com/62908209/189643088-bccd2095-b0bb-4aeb-9249-e4f454731317.jpeg">
+
+
+
 ## Slot
 
 Ik denk dat ik voor heel het team spreek als ik zeg dat we tevreden zijn met het resultaat en dat we het een leuke en interessante opdracht vonden!
