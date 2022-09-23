@@ -16,11 +16,13 @@ Ik heb zelf heel veel van CSS en HTML geleerd waar ik in de eerste instantie nie
 
 ## Leertaken
 
-Breakdown schets responsive design
+_Breakdown schets responsive design_
+
 <img alt="Oorspronkelijke schets" src="https://user-images.githubusercontent.com/62908209/190371598-e32df403-dd45-497c-b86b-8d1d8bc5f943.JPG" >
 
 
-Team canvas
+_Team canvas_
+
 <img width="50%" src="https://user-images.githubusercontent.com/62908209/189643088-bccd2095-b0bb-4aeb-9249-e4f454731317.jpeg">
 
 
