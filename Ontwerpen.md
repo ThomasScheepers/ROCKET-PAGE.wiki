@@ -36,6 +36,7 @@ Hieronder zie je 2 screenshots met daarin het eindresultaat. In de eerste foto i
 # Mobiele Versie
 
 <img width="344" alt="Screenshot 2022-09-23 at 11 38 37" src="https://user-images.githubusercontent.com/60781257/191933820-2500b258-9077-4309-8ab8-187037e5ed91.png">
+<img width="344" alt="Screenshot 2022-09-23 at 11 41 42" src="https://user-images.githubusercontent.com/60781257/191934038-1dcedef1-1e69-4e10-9bb6-5c50ba0de189.png">
 
 
 
